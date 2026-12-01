@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Verify camera can take pictures successfully</name>
+   <tag></tag>
+   <integratedEntity>
+      <productName>TESTOPS</productName>
+      <properties>
+         <entry>
+            <key>lastModifiedByName</key>
+            <value>loan katalon</value>
+         </entry>
+         <entry>
+            <key>lastModifiedByUuid</key>
+            <value>ddc94b49-a232-48fe-a2bb-59f9f7f5d2dd</value>
+         </entry>
+      </properties>
+      <type>TESTCASE</type>
+   </integratedEntity>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>f2490553-9632-4292-baf8-0fb1bd83987a</testCaseGuid>
+</TestCaseEntity>

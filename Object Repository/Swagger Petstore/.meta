@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ApiCollectionEntity>
+   <description>API collection folder</description>
+   <name>Swagger Petstore</name>
+   <tag></tag>
+   <folderType>WEBELEMENT</folderType>
+   <collectionType>SWAGGER_2_0</collectionType>
+</ApiCollectionEntity>

@@ -1,0 +1,6 @@
+Suite/Test/Step Name,Browser,Description,Tag,Start time,End time,Duration,Status
+Smoke Test,,,,14-04-2026 09:54:12,14-04-2026 09:54:13,0.270s,ERROR
+,,,,,,,
+Test Cases/Verify camera can take pictures successfully,,,,14-04-2026 09:54:12,14-04-2026 09:54:13,0.234s,ERROR
+Start setup action : setup,,,,14-04-2026 09:54:12,14-04-2026 09:54:13,0.193s,ERROR
+Start tear down : tearDown,,,,14-04-2026 09:54:13,14-04-2026 09:54:13,0.015s,PASSED
