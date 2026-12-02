@@ -1,0 +1,30 @@
+{
+  "keywordFileContentHash": "78AA6E2EF3BB8F4024CB60A0FD171C37",
+  "keywordClasses": [
+    {
+      "name": "com.mycompany.utilities.FileUtility",
+      "keywordMethods": [
+        {
+          "name": "getAbsolutePath",
+          "parameters": [
+            {
+              "name": "partialFilePath",
+              "initialExpression": "",
+              "type": {
+                "fullClassName": "java.lang.String",
+                "unresolvedClassName": "String",
+                "isArray": false,
+                "isGnericsPlaceHolder": false,
+                "hasImmutableClassName": false,
+                "genericsTypes": [],
+                "errorOnParsing": false
+              }
+            }
+          ],
+          "javadoc": ""
+        }
+      ]
+    }
+  ],
+  "javadocParsed": true
+}

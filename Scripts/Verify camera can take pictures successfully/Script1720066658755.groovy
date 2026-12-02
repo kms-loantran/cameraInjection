@@ -14,7 +14,7 @@ CustomKeywords.'com.katalon.testcloud.CameraImageInjectionExecutor.injectImage'(
 
 Mobile.tap(findTestObject('Object Repository/Capture'), 0)
 
-//Mobile.tap(findTestObject('Object Repository/Allow'), 0)
+Mobile.tap(findTestObject('Object Repository/Allow'), 5, FailureHandling.OPTIONAL)
 
 Mobile.tap(findTestObject('Object Repository/PhotoCapture'), 0)
 
