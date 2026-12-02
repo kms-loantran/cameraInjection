@@ -30,29 +30,45 @@ Mobile.tap(findTestObject('Object Repository/Use Photo'), 0)
 
 Mobile.takeScreenshot()
 
-//CustomKeywords.'com.katalon.testcloud.CameraImageInjectionExecutor.injectImage'('astronaut.png')
-//
-//Mobile.tap(findTestObject('Object Repository/Capture'), 0)
-//
-////Mobile.tap(findTestObject('Object Repository/Allow'), 0)
-//
-//Mobile.tap(findTestObject('Object Repository/PhotoCapture'), 0)
-//
-//Mobile.takeScreenshot()
-//
-//Mobile.tap(findTestObject('Object Repository/Use Photo'), 0)
-//
-//CustomKeywords.'com.katalon.testcloud.CameraImageInjectionExecutor.injectImage'('puppy.png')
-//
-//Mobile.tap(findTestObject('Object Repository/Capture'), 0)
-//
-////Mobile.tap(findTestObject('Object Repository/Allow'), 0)
-//
-//Mobile.tap(findTestObject('Object Repository/PhotoCapture'), 0)
-//
-//Mobile.takeScreenshot()
-//
-//Mobile.tap(findTestObject('Object Repository/Use Photo'), 0)
+CustomKeywords.'com.katalon.testcloud.CameraImageInjectionExecutor.injectImage'('astronaut.png')
+
+Mobile.takeScreenshot()
+
+Mobile.tap(findTestObject('Object Repository/Capture'), 0)
+
+Mobile.takeScreenshot()
+
+Mobile.tap(findTestObject('Object Repository/Allow'), 3, FailureHandling.OPTIONAL)
+
+Mobile.takeScreenshot()
+
+Mobile.tap(findTestObject('Object Repository/PhotoCapture'), 0)
+
+Mobile.takeScreenshot()
+
+Mobile.tap(findTestObject('Object Repository/Use Photo'), 0)
+
+Mobile.takeScreenshot()
+
+CustomKeywords.'com.katalon.testcloud.CameraImageInjectionExecutor.injectImage'('puppy.png')
+
+Mobile.takeScreenshot()
+
+Mobile.tap(findTestObject('Object Repository/Capture'), 0)
+
+Mobile.takeScreenshot()
+
+Mobile.tap(findTestObject('Object Repository/Allow'), 3, FailureHandling.OPTIONAL)
+
+Mobile.takeScreenshot()
+
+Mobile.tap(findTestObject('Object Repository/PhotoCapture'), 0)
+
+Mobile.takeScreenshot()
+
+Mobile.tap(findTestObject('Object Repository/Use Photo'), 0)
+
+Mobile.takeScreenshot()
 
 
 
